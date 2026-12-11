@@ -60,3 +60,11 @@ eval "$(starship init zsh)"
 
 ZVM_SYSTEM_CLIPBOARD_ENABLED=true
 
+
+# pnpm
+export PNPM_HOME='/Users/ex_lincx4/Library/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
