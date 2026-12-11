@@ -1,0 +1,64 @@
+[
+  // 切换 vim 模式
+  {
+    "key": "alt+q",
+    "command": "runCommands",
+    "args": {
+      "commands": [
+        "toggleVim"
+      ]
+    },
+    "when": "editorFocus"
+  },
+  {
+    "command": "germanScroll.bertholdUp",
+    "key": "ctrl+u",
+    "when": "vim.active && editorTextFocus && vim.mode == 'Normal'"
+  },
+  {
+    "command": "germanScroll.bertholdDown",
+    "key": "ctrl+d",
+    "when": "vim.active && editorTextFocus && vim.mode == 'Normal'"
+  },
+
+  // 打开/关闭 Explorer
+  {
+    "command": "workbench.view.explorer",
+    "key": "ctrl+e",
+    "when": "!layoutMode && !foldersViewVisible && viewContainer.workbench.view.explorer.enabled"
+  },
+  {
+    "key": "ctrl+e",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "foldersViewVisible && !layoutMode && viewContainer.workbench.view.explorer.enabled"
+  },
+  
+  // 打开/关闭 Git
+  {
+    "command": "workbench.scm.focus",
+    "key": "ctrl+g",
+    "when": "!layoutMode && !view.workbench.scm.visible"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "view.workbench.scm.visible && !layoutMode"
+  },
+
+  // 移除键位
+  {
+    "key": "cmd+b",
+    "command": "-workbench.action.toggleSidebarVisibility",
+    "when": "!layoutMode"
+  },
+  {
+    "key": "shift+cmd+e",
+    "command": "-workbench.view.explorer",
+    "when": "viewContainer.workbench.view.explorer.enabled && !layoutMode"
+  },
+  {
+    "key": "ctrl+shift+g",
+    "command": "-workbench.view.scm",
+    "when": "workbench.scm.active"
+  },
+]
